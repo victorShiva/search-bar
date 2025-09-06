@@ -1,0 +1,26 @@
+#root {
+  margin: 0 auto;
+  text-align: center;
+}
+
+.search-input{
+  width: 500px;
+  padding: 5px;
+  font-size: 1rem;
+}
+.recipe{
+  display: block;
+  padding: 5px;
+}
+.recipe:hover{
+  background-color: rgb(52, 63, 73);
+  cursor: pointer;
+}
+.results-container{
+  border: 1px solid white;
+  width: 510px;
+  margin: auto;
+  text-align: left;
+  max-height: 500px;
+  overflow-y: auto;
+}
